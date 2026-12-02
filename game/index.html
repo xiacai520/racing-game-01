@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Apex GP — Circuit Racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10160f; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { position: relative; width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #2f7a33; }
+  #test-result { position: absolute; left: 8px; bottom: 8px; color: #fff; background: rgba(0,0,0,.6);
+    font: 13px monospace; padding: 4px 8px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
